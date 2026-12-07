@@ -1,66 +1,82 @@
-QUANT FORENSICS
+# QUANT FORENSICS
 
-Independent Trading Algorithm & Data Audits
+### Independent Trading Algorithm & Data Audits
 
-Evidence first. Conclusions second.
+**Evidence first. Conclusions second.**
 
 Quant Forensics is an independent research and technical auditing project focused on identifying hidden errors in trading algorithms, backtesting systems, Python code and financial data.
 
-Our Services
+---
 
-* Trading Bot & Backtest Audits
-* AI-Generated Python Code Review
-* Look-Ahead Bias & Data Leakage Detection
-* Survivorship Bias Analysis
-* Trading Fees & Funding Analysis
-* Performance Metrics Verification
-* Financial Data Integrity & Quality Assurance
-* Trading Journal Analysis
+## Research Portfolio
 
-Research Portfolio
-
-CASE-001 | Hidden Look-Ahead Bias
+### CASE-001 | Hidden Look-Ahead Bias
 
 An independent investigation into a cryptocurrency trading strategy.
 
-Correcting a signal timing issue reduced the calculated annualized return from 64.51% to 6.37% under the tested assumptions.
+Correcting a signal timing issue reduced the calculated annualized return from **64.51% to 6.37%** under the tested assumptions.
 
-CASE-002 | Survivorship Bias
+![CASE-001 Results](QUANT_FORENSICS_CASE001_RESULTS_EN.png)
+
+**[Read the PDF research report](QUANT_FORENSICS_CASE001_REPORT_EN.pdf)**
+
+---
+
+### CASE-002 | Survivorship Bias
 
 An investigation into historical asset selection, point-in-time market universes and cryptocurrency strategy robustness.
 
-Research Principles
+![CASE-002 Results](QUANT_FORENSICS_CASE002_RESULTS_EN.png)
 
-* Reproducible numerical experiments
-* Transparent methodology
-* Explicit assumptions and limitations
-* Evidence-based conclusions
-* No fabricated results
-* No promises of profitability
-* No access to client trading accounts
+**[Read the PDF research report](QUANT_FORENSICS_CASE002_REPORT_EN.pdf)**
 
-Technology Stack
+---
 
-Python · Pandas · NumPy · Numba · Google Colab · Statistical Analysis · SHA-256
+## Our Services
 
-Commercial Services
+- Trading Bot & Backtest Audits
+- AI-Generated Python Code Review
+- Look-Ahead Bias & Data Leakage Detection
+- Survivorship Bias Analysis
+- Trading Fees & Funding Analysis
+- Performance Metrics Verification
+- Financial Data Integrity & Quality Assurance
+- Trading Journal Analysis
+
+## Research Principles
+
+- Reproducible numerical experiments
+- Transparent methodology
+- Explicit assumptions and limitations
+- Evidence-based conclusions
+- No fabricated results
+- No promises of profitability
+- No access to client trading accounts
+
+## Technology Stack
+
+Python | Pandas | NumPy | Numba | Google Colab | Statistical Analysis | SHA-256
+
+## Commercial Services
 
 Available for independent technical audits, research validation and financial data quality assessments.
 
-Disclaimer
+Audit scope, required data and deliverables are agreed before each engagement.
+
+## Disclaimer
 
 The research cases presented here are independent investigations, not previous client engagements.
 
 Our services provide technical analysis, not investment advice or guarantees of future performance.
 
-Intellectual Property
+## Intellectual Property
 
 Proprietary research infrastructure and commercial software are not included in this public repository.
 
 No general license for reuse is granted.
 
-⸻
+---
 
-QUANT FORENSICS
+**QUANT FORENSICS**
 
-Evidence first. Conclusions second.
+*Evidence first. Conclusions second.*
