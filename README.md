@@ -1,2 +1,66 @@
-# quant-forensics
-Independent audits of trading algorithms, Python code, backtesting methodology and data integrity. Evidence first. Conclusions second.
+QUANT FORENSICS
+
+Independent Trading Algorithm & Data Audits
+
+Evidence first. Conclusions second.
+
+Quant Forensics is an independent research and technical auditing project focused on identifying hidden errors in trading algorithms, backtesting systems, Python code and financial data.
+
+Our Services
+
+* Trading Bot & Backtest Audits
+* AI-Generated Python Code Review
+* Look-Ahead Bias & Data Leakage Detection
+* Survivorship Bias Analysis
+* Trading Fees & Funding Analysis
+* Performance Metrics Verification
+* Financial Data Integrity & Quality Assurance
+* Trading Journal Analysis
+
+Research Portfolio
+
+CASE-001 | Hidden Look-Ahead Bias
+
+An independent investigation into a cryptocurrency trading strategy.
+
+Correcting a signal timing issue reduced the calculated annualized return from 64.51% to 6.37% under the tested assumptions.
+
+CASE-002 | Survivorship Bias
+
+An investigation into historical asset selection, point-in-time market universes and cryptocurrency strategy robustness.
+
+Research Principles
+
+* Reproducible numerical experiments
+* Transparent methodology
+* Explicit assumptions and limitations
+* Evidence-based conclusions
+* No fabricated results
+* No promises of profitability
+* No access to client trading accounts
+
+Technology Stack
+
+Python · Pandas · NumPy · Numba · Google Colab · Statistical Analysis · SHA-256
+
+Commercial Services
+
+Available for independent technical audits, research validation and financial data quality assessments.
+
+Disclaimer
+
+The research cases presented here are independent investigations, not previous client engagements.
+
+Our services provide technical analysis, not investment advice or guarantees of future performance.
+
+Intellectual Property
+
+Proprietary research infrastructure and commercial software are not included in this public repository.
+
+No general license for reuse is granted.
+
+⸻
+
+QUANT FORENSICS
+
+Evidence first. Conclusions second.
