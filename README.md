@@ -7,6 +7,28 @@
 Quant Forensics is an independent research and technical auditing project focused on identifying hidden errors in trading algorithms, backtesting systems, Python code and financial data.
 
 ---
+## Books & Research Tools
+
+### Anatomy of Trading Errors + Python Audit Kit
+
+A practical handbook and Python toolkit for detecting hidden errors in trading algorithms, backtests and performance calculations.
+
+- 15 chapters
+- 27 practical exercises
+- 40-point audit checklist
+- Python Audit Kit
+- Reproducible numerical experiments
+
+**Available editions:**
+
+🇬🇧 [Buy English Edition](https://app.lava.top/products/2f7c874d-7a41-4ed7-b147-dbede9d47445)
+
+🇷🇺 [Buy Russian Edition](https://app.lava.top/products/11c35e15-4490-4738-9df7-68a2aa05f990)
+
+Educational and technical research materials. No trading signals or promises of profitability.
+
+---
+
 
 ## Research Portfolio
 
